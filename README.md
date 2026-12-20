@@ -6,17 +6,19 @@ Builders Building Builders.
 
 PFN is a founder-led business providing AI-assisted software engineering and business automation for clearly scoped projects. Christopher (Poet) Jenke, Founder & President, oversees scope, acceptance criteria, data handling and technical verification.
 
-## Engineering services
+## Engineering portfolio
 
-| Service | Focus |
-|---|---|
-| Python diagnostics | Reproducible issue analysis and repair plans |
-| Software QA | Functional testing and documented findings |
-| REST API integration | Read-only sandbox prototypes |
-| Workflow automation | Defined input-to-output prototypes |
-| CRM assessment | Process mapping and improvement priorities |
-| CSV reconciliation | Rule-defined data comparisons and exception reports |
-| SQLite assessment | Schema, constraints, indexes and representative queries |
+Seven independent, synthetic-data demonstrations. Each repository includes a README, runnable Python source and automated checks. A total of 29 local checks passed prior to publication. These are demonstrations—not completed external client contracts or independently certified production systems.
+
+| Service | Demonstration | Local checks |
+|---|---|---:|
+| Python Diagnostics | [pfn-python-diagnostics](https://github.com/pfnsystems/pfn-python-diagnostics) | 4 |
+| Software QA | [pfn-software-qa](https://github.com/pfnsystems/pfn-software-qa) | 5 |
+| REST API Integration | [pfn-api-integration](https://github.com/pfnsystems/pfn-api-integration) | 4 |
+| Workflow Automation | [pfn-workflow-automation](https://github.com/pfnsystems/pfn-workflow-automation) | 4 |
+| CRM Workflow Assessment | [pfn-crm-demo](https://github.com/pfnsystems/pfn-crm-demo) | 4 |
+| CSV Reconciliation | [pfn-data-reconciliation](https://github.com/pfnsystems/pfn-data-reconciliation) | 4 |
+| SQLite Schema Assessment | [pfn-sqlite-assessment](https://github.com/pfnsystems/pfn-sqlite-assessment) | 4 |
 
 ## Delivery standards
 
@@ -25,10 +27,6 @@ PFN is a founder-led business providing AI-assisted software engineering and bus
 - Document findings, verification checks and limitations.
 - Protect client information and proprietary intellectual property.
 - Use AI assistance only where permitted by the client.
-
-## Portfolio
-
-Public examples will be clearly labeled as independent demonstrations or sanitized internal PFN initiatives. They are not presented as completed external client contracts. Proprietary systems, operational data, credentials and confidential source code are not published here.
 
 ## Work with PFN
 
